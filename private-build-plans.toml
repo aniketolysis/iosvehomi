@@ -77,12 +77,12 @@ percent = "rings-continuous-slash-also-connected"
 question = "corner"
 
 [buildPlans.IosevkaCustom.weights.Regular]
-shape = 400
+shape = 500
 menu = 400
 css = 400
 
 [buildPlans.IosevkaCustom.weights.Bold]
-shape = 700
+shape = 780
 menu = 700
 css = 700
 
