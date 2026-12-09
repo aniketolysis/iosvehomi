@@ -1,0 +1,24 @@
+name: Build Iosevka Custom
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y ttfautohint
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: git clone --depth 1 https://github.com/be5invis/Iosevka.git iosevka-src
+      - working-directory: ./iosevka-src
+        run: |
+          cp ../private-build-plans.toml .
+          npm install
+          npm run build -- ttf::IosevkaCustom
+      - uses: actions/upload-artifact@v4
+        with:
+          name: IosevkaCustom-TTF
+          path: iosevka-src/dist/IosevkaCustom/TTF/*.ttf
