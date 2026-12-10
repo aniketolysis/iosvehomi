@@ -46,7 +46,7 @@ b = "toothless-rounded-serifless"
 c = "unilateral-inward-serifed"
 d = "toothless-rounded-serifless"
 e = "rounded"
-f = "serifless-crossbar-at-half-ascender-height"
+f = "flat-hook-serifless-crossbar-at-x-height"
 g = "single-storey-earless-rounded"
 i = "semi-tailed"
 j = "serifless"
@@ -90,7 +90,7 @@ menu = 700
 css = 700
 
 [buildPlans.IosevkaCustom.widths.Normal]
-shape = 600
+shape = 548
 menu = 5
 css = "normal"
 
